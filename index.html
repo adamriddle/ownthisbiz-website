@@ -13,10 +13,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/logo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Logo;font-weight:900;font-display:swap;src:url(fonts/logo.woff2) format("woff2")}
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-arrows.woff2) format("woff2");unicode-range:U+2190-2193,U+2196-2199}
 @font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
-@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#fff);--dim:light-dark(#8a8a8a,#8a8a8a);--mute:light-dark(#686868,#a3a3a3);--line:light-dark(#c9c9c9,#3d3d3d);--err:light-dark(#c42a0c,#ff8f70);--g:16px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
@@ -35,6 +38,7 @@ header nav{display:flex;align-items:flex-end;border-bottom:1px solid var(--line)
 header .main{flex:1;font-size:clamp(28px,3.75vw,56px);line-height:1;letter-spacing:-.035em;font-weight:500;padding:12px 0 9px}
 header .sub{width:clamp(190px,20vw,300px);gap:24px;font-weight:500;font-size:15px}header .sub a{min-height:44px;display:flex;align-items:flex-end;padding-bottom:10px}
 header a{color:var(--dim)}header .sub a{color:var(--mute)}header a:hover,header a[aria-current],header .name{color:var(--ink)!important}
+.name{font-family:Logo,"Arial Black","Host Grotesk",sans-serif;font-weight:900!important;letter-spacing:-.04em!important;word-spacing:-.07em}
 main>div{padding:0 var(--g)}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);border-top:1px solid var(--line);padding:11px 0 26px;margin-top:clamp(56px,7vw,112px)}
 .bar .r{display:flex;justify-content:space-between;gap:16px}
@@ -62,7 +66,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box
 
 .owners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}.owners li,.block{list-style:none;border-radius:2px;padding:14px 16px 16px;color:#000;display:flex;flex-direction:column;overflow:hidden}.owners li{aspect-ratio:1}.owners p{opacity:.72;font-weight:500}.owners svg{margin:auto auto -16px;width:86%;display:block}
 .say{font-size:clamp(36px,6.6vw,104px);line-height:.96;letter-spacing:-.042em;font-weight:400;margin:0 0 34px -.04em;max-width:15em;text-wrap:balance}
-footer{background:#000;color:#fff;margin-top:clamp(64px,8vw,128px);padding:14px var(--g) 28px;border-top:1px solid var(--line)}footer .name{font-size:clamp(56px,15.5vw,250px);line-height:.9;letter-spacing:-.055em;font-weight:500;display:block;margin:0 0 clamp(40px,7vw,110px) -.05em;white-space:nowrap}
+footer{background:#000;color:#fff;margin-top:clamp(64px,8vw,128px);padding:14px var(--g) 28px;border-top:1px solid var(--line)}footer .name{font-size:calc((100vw - 32px)/5.7);line-height:.9;letter-spacing:-.055em;font-weight:500;display:block;margin:0 0 clamp(40px,7vw,110px) -.05em;white-space:nowrap}
 footer>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px var(--g);font-size:14px}footer nav{display:grid;align-content:start}footer nav a{min-height:32px;font-weight:500}footer nav a:hover{text-decoration:underline}footer p{color:#b5b5b5;grid-column:span 2;max-width:52ch}
 
 .top{padding:clamp(26px,4vw,64px) 0 clamp(24px,3vw,48px)}.top .say2{margin-top:14px}
