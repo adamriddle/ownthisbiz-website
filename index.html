@@ -37,7 +37,8 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);padding:0 var(--g);d
 header nav{display:flex;align-items:flex-end;border-bottom:1px solid var(--line);gap:0 .5em}
 header .main{flex:1;font-size:clamp(28px,3.75vw,56px);line-height:1;letter-spacing:-.035em;font-weight:500;padding:12px 0 9px}
 header .sub{width:clamp(190px,20vw,300px);gap:24px;font-weight:500;font-size:15px}header .sub a{min-height:44px;display:flex;align-items:flex-end;padding-bottom:10px}
-header a{color:var(--dim)}header .sub a{color:var(--mute)}header a:hover,header a[aria-current],header .name{color:var(--ink)!important}
+header a{color:var(--dim)}header .sub a{color:var(--mute)}header a:hover,header a[aria-current]{color:var(--ink)!important}
+header a.name[href],footer .name{color:#ef5aae!important}
 .name{font-family:Logo,"Arial Black","Host Grotesk",sans-serif;font-weight:900!important;letter-spacing:-.04em!important;word-spacing:-.07em}
 main>div{padding:0 var(--g)}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);border-top:1px solid var(--line);padding:11px 0 26px;margin-top:clamp(56px,7vw,112px)}
