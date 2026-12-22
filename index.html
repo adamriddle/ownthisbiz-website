@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Own This Biz</title>
+<meta name="claude:search" content="A classifieds marketplace website where retiring owners list their small business for sale and buyers browse. Visitors search and filter listings, open one with its price, cash flow and owner's story, save favourites, read how it works with pricing plans and terms, and post a business in five steps. Swiss-style design: white page, hairline rules, very large grotesque type and flat, brightly coloured graphic posters for each trade. Like Craigslist for businesses, or a business-for-sale listings site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Take over a business from the owner who built it. Owners ready to retire post here, and buyers browse and message them for free.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.ownthisbiz.com/">
+<meta property="og:title" content="Own This Biz">
+<meta property="og:description" content="Take over a business from the owner who built it.">
+<meta property="og:url" content="https://www.ownthisbiz.com/">
+<meta property="og:image" content="https://www.ownthisbiz.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#fff);--dim:light-dark(#8a8a8a,#8a8a8a);--mute:light-dark(#686868,#a3a3a3);--line:light-dark(#c9c9c9,#3d3d3d);--err:light-dark(#c42a0c,#ff8f70);--g:16px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.4 "Host Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}h1,h2,h3{font-weight:500}a{color:inherit;text-decoration:none}[hidden]{display:none!important}
+h1{font-size:clamp(44px,9.4vw,152px);line-height:.94;letter-spacing:-.045em;font-weight:400;text-wrap:balance;overflow-wrap:break-word}h1:focus{outline:none}
+h2,.t{font-size:clamp(20px,1.9vw,26px);line-height:1.18;letter-spacing:-.012em;font-weight:500}h3{font-size:16px;line-height:1.3}
+:focus-visible{outline:2px solid #3f3dee;outline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}button{cursor:pointer}
+.dim{color:var(--dim)}.mute{color:var(--mute)}.small{font-size:14px}a.go,button.go{color:var(--mute);background:none;border:0;padding:0;text-align:left}a.go:hover,button.go:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:0;border-radius:2px;background:var(--ink);color:var(--bg);font-weight:500}.btn:hover{background:#3f3dee;color:#fff}.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.btn.line:hover{background:var(--ink);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:0 var(--g);display:flex;gap:0 var(--g);align-items:stretch}
+header nav{display:flex;align-items:flex-end;border-bottom:1px solid var(--line);gap:0 .5em}
+header .main{flex:1;font-size:clamp(28px,3.75vw,56px);line-height:1;letter-spacing:-.035em;font-weight:500;padding:12px 0 9px}
+header .sub{width:clamp(190px,20vw,300px);gap:24px;font-weight:500;font-size:15px}header .sub a{min-height:44px;display:flex;align-items:flex-end;padding-bottom:10px}
+header a{color:var(--dim)}header .sub a{color:var(--mute)}header a:hover,header a[aria-current],header .name{color:var(--ink)!important}
+main>div{padding:0 var(--g)}
+.bar{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);border-top:1px solid var(--line);padding:11px 0 26px;margin-top:clamp(56px,7vw,112px)}
+.bar .r{display:flex;justify-content:space-between;gap:16px}
+
+.hero h1{font-size:clamp(44px,8.7vw,200px);text-wrap:wrap;padding:clamp(28px,5.2vw,84px) 0 0;margin-left:-.05em}
+.hero .bar{margin-top:clamp(30px,4.5vw,72px);padding-bottom:18px}
+.reel{display:flex;gap:var(--g);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--g)*-1);padding:0 var(--g);scroll-padding:0 var(--g)}.reel::-webkit-scrollbar{display:none}
+.reel>a{flex:none;width:min(86vw,max(62vw,520px),1120px);scroll-snap-align:start}
+.arrows{display:flex;gap:4px}.arrows button{width:44px;height:44px;margin:-10px 0;border:0;background:none;font-size:24px;line-height:1}.arrows button:hover{color:#3f3dee}
+
+.poster{display:block;aspect-ratio:3/2;border-radius:8px;overflow:hidden;position:relative;background:var(--b0);--b0:var(--x0);--c1:var(--x1);--c2:var(--x2);--c3:var(--x3)}
+a:hover>.poster,a:focus-visible>.poster{--b0:var(--y0);--c1:var(--y1);--c2:var(--y2);--c3:var(--y3)}
+.poster svg{display:block;width:100%;height:100%}.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 16px;padding-top:9px;font-weight:500}.cap .t{overflow-wrap:anywhere}.cap .mute{font-weight:400}.cap .mute:last-child{text-align:right}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px var(--g);margin-top:34px}.card{position:relative;grid-column:span 2}.grid>:nth-child(5n+1),.grid>:nth-child(5n+2){grid-column:span 3}
+.save{position:absolute;top:0;right:0;width:52px;height:52px;border:0;background:none;display:grid;place-items:center}.save svg{width:26px;fill:#ffffffd9;stroke:#000;stroke-width:1.6}.save[aria-pressed=true] svg{fill:#000}
+.flag{position:absolute;left:0;top:0;background:#fff;color:#000;font-weight:500;font-size:14px;padding:3px 10px;border-radius:8px 0 8px 0}
+.empty{grid-column:1/-1!important;padding:8px 0 40px}.empty p{margin:6px 0 20px;color:var(--mute)}
+
+.words{display:flex;flex-wrap:wrap;gap:0 .55em;font-size:clamp(24px,3.75vw,56px);line-height:1.12;letter-spacing:-.035em;font-weight:500}.words button{background:none;border:0;padding:4px 0;color:var(--dim);min-height:44px}.words button:hover,.words [aria-pressed=true]{color:var(--ink)}
+label.f{display:block;font-size:14px;color:var(--mute)}
+input,select,textarea{width:100%;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;font-size:20px;font-weight:500;color:var(--ink)}select{appearance:none;padding-right:24px;background:linear-gradient(45deg,#0000 50%,currentColor 0) right 7px center/7px 7px no-repeat,linear-gradient(-45deg,#0000 50%,currentColor 0) right 0 center/7px 7px no-repeat}option{color:#000;background:#fff;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 1px 0 var(--ink)}::placeholder{color:var(--dim);opacity:1}textarea{min-height:130px;resize:vertical;display:block}
+.tools{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px var(--g);margin-top:36px}.opts{margin-top:20px;gap:4px 28px}.opts button{border:0;background:none;padding:0;min-height:44px;display:flex;gap:9px;align-items:center;font-weight:500;color:var(--mute)}.opts button::before{content:"";width:13px;height:13px;border-radius:50%;border:1.5px solid currentColor}.opts [aria-pressed=true]{color:var(--ink)}.opts [aria-pressed=true]::before{background:currentColor}
+
+.owners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}.owners li,.block{list-style:none;border-radius:2px;padding:14px 16px 16px;color:#000;display:flex;flex-direction:column;overflow:hidden}.owners li{aspect-ratio:1}.owners p{opacity:.72;font-weight:500}.owners svg{margin:auto auto -16px;width:86%;display:block}
+.say{font-size:clamp(36px,6.6vw,104px);line-height:.96;letter-spacing:-.042em;font-weight:400;margin:0 0 34px -.04em;max-width:15em;text-wrap:balance}
+footer{background:#000;color:#fff;margin-top:clamp(64px,8vw,128px);padding:14px var(--g) 28px;border-top:1px solid var(--line)}footer .name{font-size:clamp(56px,15.5vw,250px);line-height:.9;letter-spacing:-.055em;font-weight:500;display:block;margin:0 0 clamp(40px,7vw,110px) -.05em;white-space:nowrap}
+footer>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px var(--g);font-size:14px}footer nav{display:grid;align-content:start}footer nav a{min-height:32px;font-weight:500}footer nav a:hover{text-decoration:underline}footer p{color:#b5b5b5;grid-column:span 2;max-width:52ch}
+
+.top{padding:clamp(26px,4vw,64px) 0 clamp(24px,3vw,48px)}.top .say2{margin-top:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}.split .info{display:flex;flex-direction:column;justify-content:space-between;gap:28px}.price{font-size:clamp(44px,7vw,112px);line-height:.95;letter-spacing:-.045em;margin-left:-.04em}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}.facts b{display:block;font-weight:500;font-size:clamp(24px,3.4vw,52px);line-height:1.05;letter-spacing:-.035em}
+.story{font-size:clamp(20px,1.9vw,26px);line-height:1.28;letter-spacing:-.012em;white-space:pre-line;overflow-wrap:anywhere;max-width:32em}
+dl div{display:grid;grid-template-columns:1fr 2fr;gap:var(--g);padding:10px 0;border-bottom:1px solid var(--line)}dl div:first-child{padding-top:0}dt{color:var(--mute)}dd{font-weight:500;overflow-wrap:anywhere}
+.stackf{display:grid;gap:20px;align-content:start;justify-items:start}.stackf>*{width:100%}.stackf>.btn{width:auto}
+.block{background:#f8d749;gap:14px;--mute:#4c4212;--line:#00000055;--ink:#000;align-self:start}.block .price{margin-top:14px;font-size:clamp(38px,5vw,76px)}input[type=range]{min-height:44px;border:0;padding:0;accent-color:#000;box-shadow:none}
+
+.sell{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px clamp(24px,5vw,90px);align-items:start}.sell aside{position:sticky;top:92px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--g);list-style:none;margin-bottom:34px}.steps button{width:100%;min-height:48px;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:9px 0;font-weight:500;color:var(--dim)}.steps .done{color:var(--ink)}.steps [aria-current]{color:var(--ink);border-color:var(--ink);box-shadow:inset 0 2px 0 var(--ink)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:28px var(--g)}.w{grid-column:1/-1}.hint,.err{font-size:14px;display:block;margin-top:5px;color:var(--mute);font-weight:400}.err{color:var(--err);font-weight:500}.err:empty{display:none}[aria-invalid=true]{border-color:var(--err)}
+.check{display:flex;gap:12px;font-weight:500;cursor:pointer;min-height:44px}.check input{width:22px;height:22px;min-height:0;flex:none;accent-color:#3f3dee;margin:0}
+fieldset{border:0;padding:0;margin:0}legend{font-size:14px;color:var(--mute);padding:0;margin-bottom:10px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}.pick button{border:0;padding:0;background:none;border-radius:8px;font-size:13px;text-align:left}.pick .poster{margin-bottom:3px}.pick [aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}
+header nav{white-space:nowrap}header .sub .hw{display:none}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}.plan{border-radius:8px;padding:14px 16px 16px;display:flex;flex-direction:column;min-height:clamp(330px,34vw,480px)}.plan .big{font-size:clamp(64px,10.5vw,168px);line-height:.9;letter-spacing:-.055em;margin:auto 0 6px -.04em}.plan .t+.t{opacity:.75}.plan .best{font-weight:500;font-size:14px;align-self:flex-start;background:#f8d749;color:#000;border-radius:4px;padding:3px 9px;margin-bottom:8px}.plan .btn{background:#000;color:#fff;justify-content:center;margin-top:16px}.plan[data-p=year] .btn{background:#fff;color:#000}.plan .btn:hover{background:#f8d749;color:#000}
+.costs{display:grid;gap:14px;align-content:end}.costs>div>p{display:flex;justify-content:space-between;font-weight:500;margin-bottom:4px}.costs i{display:block;height:36px;border-radius:4px;min-width:4px}
+.terms{columns:2;column-gap:var(--g)}.terms section{break-inside:avoid;padding:0 0 26px;max-width:60ch}.terms p{color:var(--mute);margin-top:4px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:14px 16px;cursor:pointer;margin-bottom:10px}.opt:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.opt>:nth-child(3n){text-align:right}.opt input{width:22px;height:22px;min-height:0;accent-color:#3f3dee;margin:0}
+#toast{position:fixed;left:var(--g);bottom:var(--g);z-index:9;background:#f8d749;color:#000;border-radius:2px;padding:14px 16px;font-weight:500;display:flex;gap:20px;align-items:center;max-width:calc(100vw - 32px)}#toast button{border:0;background:none;text-decoration:underline;font-weight:600;min-height:32px}
+@media(max-width:820px){.hw{font-size:inherit}header .main .hw{display:none}header .sub .hw{display:flex}header .sub{width:auto}.grid{gap:32px var(--g)}.card,.grid>*{grid-column:span 3!important}.grid>:nth-child(5n+1){grid-column:1/-1!important}.sell{grid-template-columns:minmax(0,1fr)}.sell aside{position:static;max-width:420px}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.tools .q{grid-column:1/-1}.owners li{aspect-ratio:auto;min-height:300px}}
+@media(max-width:600px){.plans{grid-template-columns:minmax(0,1fr)}.plan{min-height:350px}.plan .big{font-size:96px}.terms{columns:1}.bar{grid-template-columns:minmax(0,1fr)}.arrows{display:none}.bar .go{white-space:nowrap}.bar:has(.r){grid-template-columns:auto auto;justify-content:space-between}html{scroll-padding-top:110px}header{flex-wrap:wrap}header .main{flex:1 0 100%;padding-bottom:7px}header .sub{width:100%;border:0}header .sub a{min-height:40px}.card,.grid>*{grid-column:1/-1!important}.split,.owners{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr;row-gap:24px}.fields{grid-template-columns:minmax(0,1fr)}.steps button{font-size:13px;line-height:1.2}footer>div{grid-template-columns:1fr 1fr}.tools{gap:18px 12px}.tools select{font-size:16px}}
+</style></head><body>
+<header><nav class="main" aria-label="Main"><a class="name" href="#home" data-name></a><a href="#browse">Browse</a><a href="#sell">Sell</a><a class="hw" href="#how">How it works</a></nav><nav class="sub" aria-label="More"><a class="hw" href="#how">How it works</a><a href="#saved">Saved<span id="nsaved"></span></a><a href="#mine">My listings</a></nav></header>
+<main>
+<div id="v-home">
+ <div class="hero"><h1 tabindex="-1">Take over a business from the owner who built it</h1>
+ <div class="bar"><h2>Just listed</h2><div class="r t"><a class="go" href="#browse">All businesses →</a><span class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></span></div></div>
+ <div class="reel" id="street" tabindex="0" aria-label="Newest businesses for sale"></div></div>
+ <section id="browse-top"><div class="bar"><h2>Businesses for sale</h2><div class="r"><p class="t mute" id="count" aria-live="polite"></p></div></div>
+  <div class="words" id="cats"></div>
+  <div class="tools"><label class="f q">Search<input id="q" type="search" placeholder="Bakery, Vermont, auto repair"></label><label class="f">State<select id="state"></select></label><label class="f">Asking price<select id="max"><option value="">Any price</option><option value="150000">Under $150,000</option><option value="300000">Under $300,000</option><option value="500000">Under $500,000</option><option value="1000000">Under $1 million</option></select></label><label class="f">Sort by<select id="sort"><option value="new">Newest</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="cash">Most cash flow</option><option value="old">Oldest business</option></select></label></div>
+  <div class="row opts" id="opts"></div>
+  <div class="grid" id="list"></div><p class="small mute" style="margin-top:28px">Sample listings. The businesses, owners and figures are made up.</p>
+ </section>
+ <section><div class="bar"><h2>For owners</h2><div class="r t"><a class="go" href="#how">How it works →</a></div></div>
+  <p class="say">Ready to retire? Hand it to someone who'll keep it going.</p>
+  <ol class="owners">
+  <li style="background:#d0beff"><h3 class="t">Tell your story</h3><p class="t">What you built, why you're moving on, and who you'd love to see behind the counter.</p><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M20 150a65 65 0 0 1 65-65V30a120 120 0 0 0-65 105zM160 150a65 65 0 0 1 65-65V30a120 120 0 0 0-65 105z" fill="#ff5b35"/><circle cx="85" cy="115" r="58" fill="#ff5b35"/><circle cx="225" cy="115" r="58" fill="#ff5b35"/></svg></li>
+  <li style="background:#ff8c5d"><h3 class="t">Share what you're comfortable with</h3><p class="t">Price, revenue and cash flow. Hide the name and town if staff or customers don't know yet.</p><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M20 150V96h56v54zM90 150V62h56v88zM160 150V78h56v72zM230 150V20h56v130z" fill="#000"/><path d="M0 84h300v26H0z" fill="#f8d749"/></svg></li>
+  <li style="background:#cfe2da"><h3 class="t">Choose your buyer</h3><p class="t">Interested people message you. You decide who gets a call, a visit and the books.</p><svg viewBox="0 0 300 150" aria-hidden="true"><circle cx="70" cy="80" r="54" fill="#3f3dee"/><circle cx="70" cy="80" r="21" fill="#cfe2da"/><path d="M118 66h176v28h-26v34h-24V94h-18v24h-24V94h-84z" fill="#3f3dee"/></svg></li></ol>
+ </section>
+</div>
+<div id="v-how" hidden>
+ <div class="top"><h1 tabindex="-1">How it works</h1></div>
+ <div class="bar" style="margin-top:0"><h2>If you're selling</h2><dl>
+  <div><dt>Post</dt><dd>Add your story, your numbers and a poster or photo. You can keep the name and town private.</dd></div>
+  <div><dt>Pick a plan</dt><dd>A week, a month at a time, or a full year. Every plan has the same features.</dd></div>
+  <div><dt>Talk to buyers</dt><dd>Messages come to you. You decide who gets a call, a visit and the books.</dd></div>
+  <div><dt>Close your way</dt><dd>You agree on the sale directly with the buyer. We take no commission.</dd></div></dl></div>
+ <div class="bar" style="margin-top:30px"><h2>If you're buying</h2><dl>
+  <div><dt>Browse for free</dt><dd>Search, save and message owners at no cost.</dd></div>
+  <div><dt>Ask questions</dt><dd>Learn why they're selling, what's included and how long they'll help you settle in.</dd></div>
+  <div><dt>Check everything</dt><dd>Have an accountant and a lawyer review the books, lease and contracts before you pay anything.</dd></div></dl></div>
+ <section id="pricing"><div class="bar"><h2>What it costs to post</h2><p class="t mute">One listing, no commission</p></div>
+  <div class="plans" id="plans"></div>
+  <div class="split" style="margin-top:clamp(40px,5vw,72px)"><div><h2>Which plan costs least?</h2><p class="mute" style="max-width:44ch;margin:8px 0 18px">In 2025, half of the small businesses sold through BizBuySell took more than 170 days to close, or about 24 weeks. <a href="https://bizbuysell.com/blog/2025-year-in-review/" style="text-decoration:underline">See the source</a></p><label class="f">Listed for <span id="o-weeks"></span><input type="range" id="c-weeks" min="1" max="52" value="24"></label></div><div class="costs" id="costs" aria-live="polite"></div></div>
+  <div class="bar"><h2>In every plan</h2><dl><div><dt>Your listing</dt><dd>Full story, numbers, and a poster or your own photo</dd></div><div><dt>Privacy</dt><dd>Hide the business name and town if you need to</dd></div><div><dt>Messages</dt><dd>Unlimited messages from buyers</dd></div><div><dt>Changes</dt><dd>Edit, mark as sold or delete at any time</dd></div></dl></div>
+ </section>
+ <section id="terms-top"><div class="bar"><h2>Terms</h2><p class="t mute">Draft for review by a lawyer. Not in effect yet.</p></div>
+  <div class="terms" id="termlist"></div></section>
+</div>
+<div id="v-page" hidden></div>
+</main>
+<footer><a class="name" href="#home" data-name></a><div><nav aria-label="Buy"><a href="#browse">Browse businesses</a><a href="#saved">Saved</a><a href="#how">How it works</a></nav><nav aria-label="Sell"><a href="#sell">Post your business</a><a href="#mine">My listings</a><a href="#pricing">Pricing</a><a href="#terms">Terms</a></nav><p>ownthisbiz.com<br>Early preview. Anything you post or save stays in this browser, and messages are not delivered yet. Have a lawyer and an accountant check the books before you buy or sell.</p></div></footer>
+<div id="toast" role="status" hidden></div>
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US'),short=n=>n>=1e6?'$'+(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':'$'+Math.round(n/1e3)+'k';
+const num=v=>+String(v??'').replace(/[^\d.]/g,'')||0;
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('nk-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('nk-'+k,JSON.stringify(v));return true}catch{return false}};
+const NAME='Own This Biz'; // the site's name, shown in the header and footer
+const CATS={'Food & drink':'slices','Shops':'books','Auto & marine':'wheel','Trades & making':'chair','Inns & lodging':'rooms','Farm & garden':'leaf','Services':'drum','Professional':'abacus'};
+const SYM={letter:'Initial',slices:'Bread',pan:'Skillet',books:'Books',wheel:'Wheel',boat:'Boat',chair:'Chair',rooms:'Windows',leaf:'Leaves',drum:'Washer',pole:'Barber',nuts:'Hardware',abacus:'Abacus'};
+// name, ground, then three inks
+const PAL=[['Orange','#ee4b27','#111','#ffd0bd','#f8d749'],['Blue','#3f3dee','#fff','#ff8262','#b5b8ff'],['Mint','#cfe2da','#ef5aae','#6f8027','#7396ea'],['Lilac','#d0beff','#ff5b35','#23211f','#fff'],['Yellow','#f8d749','#111','#3f3dee','#fff'],['Grey','#e6e6e6','#ee4b27','#111','#9a9a9a'],['Forest','#14532f','#ffb3d9','#f8d749','#7cc698'],['Pink','#ffb7d5','#d3271c','#3f3dee','#fff'],['Black','#161616','#f8d749','#ff8c5d','#fff']];
+const A='var(--c1)',B='var(--c2)',C='var(--c3)',G='var(--b0)';
+const many=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const slice=(x,y,f,g)=>`<g transform="translate(${x} ${y})"><path d="M-104 150V-6C-172-34-160-140-62-140H62C160-140 172-34 104-6V150z" fill="${f}"/><path d="M-84 130V-20C-138-40-126-120-56-120H56C126-120 138-40 84-20V130z" fill="${g}"/></g>`;
+const ART={
+letter:l=>`<circle cx="430" cy="130" r="190" fill="${C}"/><text x="300" y="368" text-anchor="middle" font-family="Host Grotesk,Helvetica,Arial,sans-serif" font-weight="600" font-size="470" fill="${A}">${e((l.hide?l.what:l.name)?.trim()?.[0]?.toUpperCase()||'A')}</text>`,
+slices:()=>slice(150,215,A,C)+slice(300,215,A,B)+slice(450,215,A,C),
+pan:()=>`<path d="M-10 172h190v56H-10z" fill="${A}"/><circle cx="350" cy="200" r="182" fill="${A}"/><circle cx="350" cy="200" r="158" fill="${B}"/><path d="M262 170c-20-70 60-100 104-72 50-26 122 24 88 82 38 58-20 122-82 98-60 34-136-38-110-108z" fill="${C}"/><circle cx="352" cy="190" r="46" fill="${A}"/>`,
+books:()=>[[20,60,66,B],[92,96,64,A],[162,30,54,C],[222,120,72,A],[300,48,60,B]].map(([x,y,w,f])=>`<path d="M${x} ${y}h${w}v400h-${w}z" fill="${f}"/><path d="M${x} ${y+44}h${w}v12h-${w}zM${x} ${y+72}h${w}v5h-${w}z" fill="${G}"/>`).join('')+`<g transform="rotate(-17 480 400)"><path d="M424 40h84v420h-84z" fill="${A}"/><path d="M424 92h84v16h-84zM424 126h84v6h-84z" fill="${G}"/></g>`,
+wheel:()=>`<circle cx="300" cy="250" r="232" fill="${A}"/><circle cx="300" cy="250" r="150" fill="${C}"/><circle cx="300" cy="250" r="126" fill="${B}"/>${many(5,i=>`<path d="M278 250 266 112h68l-12 138z" fill="${C}" transform="rotate(${i*72} 300 250)"/>`)}<circle cx="300" cy="250" r="44" fill="${A}"/>${many(5,i=>`<circle cx="300" cy="223" r="6" fill="${C}" transform="rotate(${i*72+36} 300 250)"/>`)}`,
+boat:()=>`<circle cx="452" cy="128" r="96" fill="${B}"/><path d="M286 34v232H96C190 210 262 130 286 34z" fill="${A}"/><path d="M306 78c30 90 84 150 150 188H306z" fill="${C}"/><path d="M84 284h436c-14 60-60 92-116 92H190c-54 0-92-36-106-92z" fill="${A}"/><path d="M0 344q50-34 100 0t100 0 100 0 100 0 100 0 100 0v60H0z" fill="${B}"/>`,
+chair:()=>`<circle cx="386" cy="168" r="148" fill="${C}"/><path d="M168 30h34v370h-34zM168 218h250v36H168zM384 218h34v182h-34z" fill="${A}"/><path d="M202 58h56v136h-56z" fill="${B}"/><path d="M202 318h182v18H202z" fill="${A}"/>`,
+rooms:()=>many(12,i=>{const x=64+(i%4)*126,y=28+(i/4|0)*122,f=[A,C,A,A,A,A,B,A,C,A,A,A][i];return `<path d="M${x} ${y+102}V${y+46}a47 47 0 0 1 94 0v56z" fill="${f}"/><path d="M${x+45} ${y}h4v102h-4zM${x} ${y+50}h94v4H${x}z" fill="${G}"/>`}),
+leaf:()=>`<path d="M293 0h14v400h-14z" fill="${B}"/>${many(3,i=>{const y=128+i*132,f=[A,C,A][i],g=[C,A,C][i];return `<path d="M293 ${y}C120 ${y+10} 60 ${y-70} 50 ${y-120}c130-20 230 20 243 120z" fill="${f}"/><path d="M307 ${y}c173 10 233-70 243-120-130-20-230 20-243 120z" fill="${g}"/>`})}`,
+drum:()=>`<circle cx="300" cy="200" r="184" fill="${A}"/><circle cx="300" cy="200" r="150" fill="${C}"/><path d="M150 200q38-44 75 0t75 0 75 0 75 0a150 150 0 0 1-300 0z" fill="${B}"/><path d="M165 262q34-30 68 0t67 0 67 0 68 0" fill="none" stroke="${C}" stroke-width="12"/><circle cx="60" cy="54" r="26" fill="${A}"/><path d="M500 34h70v14h-70zm0 28h70v14h-70z" fill="${A}"/>`,
+pole:()=>`<clipPath id="pc${++uid}"><path d="M200 70h200v260H200z"/></clipPath><path d="M200 70h200v260H200z" fill="${C}"/><g clip-path="url(#pc${uid})">${many(5,i=>`<path d="m180 ${40+i*132} 240-140v52L180 ${92+i*132}z" fill="${A}"/><path d="m180 ${106+i*132} 240-140v26L180 ${132+i*132}z" fill="${B}"/>`)}</g><path d="M176 40h248v34H176zM176 326h248v34H176z" fill="${B}"/><path d="M226 40a74 60 0 0 1 148 0zM226 360a74 60 0 0 0 148 0z" fill="${A}"/>`,
+nuts:()=>many(6,i=>{const x=112+(i%3)*188,y=106+(i/3|0)*188,f=[A,B,A,C,A,B][i];return `<path d="M${x-92} ${y}l46-80h92l46 80-46 80h-92z" fill="${f}"/><circle cx="${x}" cy="${y}" r="40" fill="${G}"/>`}),
+abacus:()=>`<path d="M40 24h16v352H40zM544 24h16v352h-16z" fill="${A}"/>${[[70,130,190,430,490],[70,300,360,420,490],[70,130,370,430,490],[180,240,300,430,490]].map((r,i)=>{const y=66+i*89;return `<path d="M40 ${y-4}h520v8H40z" fill="${A}"/>`+r.map((x,j)=>`<ellipse cx="${x+22}" cy="${y}" rx="28" ry="40" fill="${[A,B,C][(i+j)%3]}"/>`).join('')}).join('')}`};
+const STATES='Alabama,Alaska,Arizona,Arkansas,California,Colorado,Connecticut,Delaware,Florida,Georgia,Hawaii,Idaho,Illinois,Indiana,Iowa,Kansas,Kentucky,Louisiana,Maine,Maryland,Massachusetts,Michigan,Minnesota,Mississippi,Missouri,Montana,Nebraska,Nevada,New Hampshire,New Jersey,New Mexico,New York,North Carolina,North Dakota,Ohio,Oklahoma,Oregon,Pennsylvania,Rhode Island,South Carolina,South Dakota,Tennessee,Texas,Utah,Vermont,Virginia,Washington,West Virginia,Wisconsin,Wyoming'.split(',');
+// prices, in dollars, used on the How it works page and in the posting form
+const PLANS={week:{name:'One week',price:10,per:'for 7 days',days:7,bg:'#cfe2da',ink:'#000',say:'A quick way to test interest.',renew:'Ends by itself. Nothing renews.'},month:{name:'Monthly',price:20,per:'a month',days:0,bg:'#ff8c5d',ink:'#000',say:'Stay listed as long as you need.',renew:'Renews each month until you cancel.'},year:{name:'One year',price:99,per:'for 12 months',days:365,bg:'#3f3dee',ink:'#fff',say:'Enough time to find the right buyer.',renew:'Ends by itself. Nothing renews.',best:'Lowest cost after 4 months'}};
+const planCost=(k,w)=>k==='week'?w*PLANS.week.price:k==='month'?Math.ceil(w*7/30.44)*PLANS.month.price:PLANS.year.price;
+const planEnds=l=>{const p=PLANS[l.plan];if(!p)return '';const t=new Date(l.at),f=x=>x.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});if(l.plan==='month'){const now=new Date(),day=t.getDate();let n=1,x;do{x=new Date(t.getFullYear(),t.getMonth()+n,1);x.setDate(Math.min(day,new Date(x.getFullYear(),x.getMonth()+1,0).getDate()));n++}while(x<=now);return `${p.name} plan, renews ${f(x)}`}if(l.plan==='year')t.setFullYear(t.getFullYear()+1);else t.setDate(t.getDate()+p.days);return `${p.name} plan, runs until ${f(t)}`};
+const TERMS=[
+['What we are','Own This Biz (ownthisbiz.com) is an advertising site. We are not a business broker, real estate agent, lender, lawyer or financial adviser, and we are not a party to any sale. Buyers and sellers deal with each other directly.'],
+['Who can post','You must be at least 18, and either own the business or have written permission from the owner to advertise it.'],
+['Plans and payment','One week costs $10, monthly costs $20 a month, and one year costs $99. Each plan covers one business. You pay in full when you publish, and sales tax is added where the law requires it. We take no commission on a sale.'],
+['Renewal and canceling','The weekly and yearly plans end by themselves and do not renew. The monthly plan charges $20 every month until you cancel. You can cancel online at any time from My listings, and your listing stays up until the end of the month you paid for.'],
+['Refunds','If you change your mind within 7 days of buying a monthly or yearly plan for the first time, we refund it in full. After that, and for weekly plans, fees are not refunded, including when a business sells early. If we remove a listing by mistake, we restore it or refund the unused time.'],
+['Honest listings','Everything you post must be true and up to date, including price, revenue and cash flow. Tell serious buyers about debts, lawsuits, lease problems or anything else that would change their decision.'],
+['What is not allowed','Illegal businesses, pyramid schemes, offers of shares or investments to the public, businesses you do not have the right to sell, copied photos or text, and discrimination or harassment of any kind. We can refuse or remove a listing that breaks these terms.'],
+['Buyers','We do not check the figures or claims in a listing. Do your own research, get professional advice, and do not send a deposit before you have a signed agreement.'],
+['Your content and privacy','You keep the rights to what you post and allow us to show it on the site and in our advertising. Your email address stays private. A full privacy policy will be published before launch.'],
+['No guarantee','We cannot promise that a business will sell, how many messages you will get, or that the site will always be available. As far as the law allows, our responsibility to you is limited to the fees you paid in the last 12 months.'],
+['Changes to these terms','We will email you at least 30 days before a change to prices or terms. A new price never affects time you have already paid for.']];
+const S=(id,name,what,cat,town,state,est,price,rev,cash,staff,owner,color,sym,o,why,story,incl)=>({id,name,what,cat,town,state,est,price,rev,cash,staff,owner,color,sym,train:o.train||'',prop:!!o.prop,fin:!!o.fin,days:o.days,why,story,incl});
+const SAMPLES=[
+S('marlow',"Marlow's Bakery",'Bakery','Food & drink','Galena','Illinois',1984,385000,612000,148000,7,'Ruth',0,'slices',{train:'3 months',fin:1,days:2},'Retiring after 42 years',"I opened with one oven and my mother's rye recipe. We now bake for the counter, eleven restaurants and most of the town's birthdays.\n\nMy hands are done with 4 a.m. starts, but the bakery isn't done. Our head baker has been here 16 years and wants to stay. I'd love a buyer who'll keep the rye on the shelf.",'Two deck ovens, mixers, delivery van, all recipes, wholesale accounts'),
+S('tidewater','Tidewater Boatworks','Boat repair yard','Auto & marine','Camden','Maine',1979,890000,1140000,262000,9,'Hank',1,'boat',{train:'6 months',prop:1,days:5},'Retiring',"Wooden boats, fiberglass repair and winter storage for 64 hulls. Storage alone covers the fixed costs, and there's a waiting list each fall.\n\nThe yard, the slip and the travel lift all go with the sale. I'll stay through one full season so you meet every customer.",'Waterfront yard, 35-ton lift, workshop tools, storage contracts'),
+S('pine','Pine & Page Books','Independent bookshop','Shops','Asheville','North Carolina',1996,165000,428000,71000,4,'Joan',2,'books',{train:'2 months',fin:1,days:1},'Moving closer to grandchildren',"New and used books, a children's corner and a Thursday reading group that has never missed a week.\n\nNobody gets rich selling books, but this shop has paid its people and its rent every month for 30 years.",'14,000 books, fixtures, website, lease with 6 years left'),
+S('ortega','Ortega Auto Repair','Auto repair shop','Auto & marine','Tucson','Arizona',1991,640000,980000,214000,6,'Luis',4,'wheel',{train:'4 months',prop:1,days:8},'Retiring',"Five bays, honest estimates and customers whose parents were customers. Four of my six mechanics have been here over ten years.\n\nWe turn away hybrid work today. A buyer who wants it has room to grow.",'Building and lot, five lifts, diagnostic equipment, parts inventory'),
+S('lantern','The Lantern Inn','12-room inn','Inns & lodging','Stowe','Vermont',1987,1950000,745000,231000,8,'Paul and Edie',8,'rooms',{train:'A full season',prop:1,days:12},'Retiring together',"Twelve rooms, a breakfast people plan their trips around, and a front porch with a view of the mountain. We raised three kids in the owner's apartment upstairs.\n\nThe roof and boilers are both less than five years old.",'Building on 3 acres, furnishings, owner\'s apartment, future bookings'),
+S('fern','Fern Hollow Nursery','Plant nursery','Farm & garden','Salem','Oregon',1998,475000,690000,139000,5,'Marcy',6,'leaf',{train:'Through spring',fin:1,days:3},'Health and rest',"Native plants and fruit trees, grown on site in four glasshouses. Landscapers make up about 60% of sales.\n\nSpring is wild, winter is quiet. If you like dirt and regulars, you'll be happy here.",'Four glasshouses, irrigation, stock, tractor, land lease'),
+S('suds','Suds & Co.','Laundromat','Services','Toledo','Ohio',2003,240000,226000,88000,2,'Denise',3,'drum',{train:'1 month',fin:1,days:4},'Simplifying before retirement',"Thirty-two machines on a busy corner beside a grocery store. It runs from 6 to 10 with one attendant per shift.\n\nHalf the washers were replaced in 2023. The rest have a few good years left, and I've priced that in.",'32 machines, card payment system, lease with 8 years left'),
+S('kessler','Kessler Cabinetry','Custom cabinet shop','Trades & making','Lancaster','Pennsylvania',1982,560000,1210000,203000,11,'Walt',5,'chair',{train:'6 months',days:9},'Retiring at 71',"Kitchens and built-ins for builders across three counties. We're booked four months out.\n\nMy foreman can run the floor. What the shop needs is someone who likes customers and can quote a job.",'CNC router, spray booth, hand tools, two trucks, order book'),
+S('skillet','Blue Skillet Diner','Diner','Food & drink','Amarillo','Texas',1972,195000,540000,82000,10,'Peggy',8,'pan',{train:'2 months',fin:1,days:6},'Second-generation owner retiring',"Forty-eight seats, breakfast all day and a counter that fills by 6:15. My dad opened it and I've run it since 1994.\n\nWe close at 2 p.m. There's a dinner business here for someone with more energy than me.",'Full kitchen, furniture, sign, recipes, lease with 5 years left'),
+S('clipper','Clipper Street Barbers','Barbershop','Services','Duluth','Minnesota',1968,78000,212000,61000,3,'Gene',7,'pole',{train:'1 month',days:7},'Hanging up the clippers',"Four chairs, three barbers and a pole that still spins. I bought it from the man who gave me my first haircut.\n\nThe barbers rent their chairs, so the income is steady even when you're not cutting.",'Four vintage chairs, fixtures, phone number, chair-rental agreements'),
+S('dale',"Dale's Hardware",'Hardware store','Shops','Bozeman','Montana',1961,725000,1680000,187000,12,'Dale Jr.',0,'nuts',{train:'3 months',prop:1,days:14},'No one in the family to take it on',"If we don't have the bolt, you don't need the bolt. Contractors have accounts here that go back to my father.\n\nThe upstairs is empty and would make two good apartments.",'Building, inventory at cost, contractor accounts, key-cutting and paint equipment'),
+S('ledger','Whitcomb Bookkeeping','Bookkeeping practice','Professional','Des Moines','Iowa',1995,210000,264000,118000,2,'Carol',1,'abacus',{train:'One tax season',fin:1,days:10},'Retiring after this tax season',"Eighty-six small-business clients on monthly retainers. Most have been with me over eight years.\n\nI'd stay part time through your first tax season so clients hear about the change from me.",'Client agreements, software, furnished office')];
+let uid=0;
+const title=l=>l.hide?`${l.what||'Business'} in ${l.state||'your state'}`:l.name||'Your business name';
+const place=l=>l.hide||!l.town?l.state||'Your state':`${l.town}, ${l.state||'your state'}`;
+const symOf=l=>Object.hasOwn(SYM,l.sym)?l.sym:CATS[l.cat]||'letter',palOf=l=>PAL[+l.color]?+l.color:0;
+const poster=l=>{const p=palOf(l),v=(n,c)=>PAL[c].slice(1).map((h,i)=>`--${n}${i}:${h}`).join(';');return `<span class="poster" style="${v('x',p)};${v('y',(p+4)%PAL.length)}">${isPhoto(l.photo)?`<img src="${l.photo}" alt="">`:`<svg viewBox="0 0 600 400" aria-hidden="true">${ART[symOf(l)](l)}</svg>`}</span>`};
+let mine=get('mine',[]),saved=get('saved',[]),sent=get('sent',{}),F={q:'',state:'',max:'',sort:'new',cat:'',train:false,prop:false,fin:false},msg={},calc={down:20,rate:10},step=0,editing=null;
+const blank=()=>({name:'',what:'',cat:'',town:'',state:'',est:'',staff:'',price:'',rev:'',cash:'',prop:false,fin:false,hide:false,owner:'',email:'',why:'',story:'',incl:'',train:'',color:1,sym:'',photo:'',plan:'',agree:false});
+let d={...blank(),...get('draft',{})};
+const all=()=>[...mine.map(l=>({...l,own:true,days:Math.max(0,Math.floor((Date.now()-l.at)/864e5))})),...SAMPLES],find=id=>all().find(l=>l.id===id);
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.500 3 12 3 8.700A4.700 4.700 0 0 1 12 7a4.700 4.700 0 0 1 9 1.700c0 3.300-2 6.800-9 11.800z"/></svg>';
+const isPhoto=p=>/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(p||'');
+const card=(l,plain)=>{const p=num(l.price),body=`${poster(l)}${l.sold?'<span class="flag">Sold</span>':l.own?'<span class="flag">Your listing</span>':''}<span class="cap"><span class="t">${e(title(l))}</span><span class="t">${p?usd(p):'Price'}</span><span class="mute">${l.hide?'Name shared on request':e(l.what||'Type of business')+', '+e(place(l))}</span><span class="mute">${num(l.cash)?short(num(l.cash))+' cash flow':''}</span></span>`;
+return plain?body:`<article class="card"><a href="#listing-${e(l.id)}">${body}</a>${heart(l)}</article>`};
+const heart=l=>`<button class="save" data-save="${e(l.id)}" aria-pressed="${saved.includes(l.id)}" aria-label="Save ${e(title(l))}">${HEART}</button>`;
+
+function drawStreet(){$('#street').innerHTML=all().filter(l=>!l.sold).sort((a,b)=>a.days-b.days).slice(0,6).map(l=>`<a href="#listing-${e(l.id)}">${poster(l)}<span class="cap"><span class="t">${e(title(l))}</span><span class="t">${usd(l.price)}</span><span class="mute">${e(l.what)}, ${e(place(l))}</span><span class="mute">${l.est?'Since '+e(l.est):''}</span></span></a>`).join('')}
+const ORD={new:(a,b)=>a.days-b.days,low:(a,b)=>a.price-b.price,high:(a,b)=>b.price-a.price,cash:(a,b)=>b.cash-a.cash,old:(a,b)=>a.est-b.est};
+function drawList(){
+ const w=F.q.toLowerCase().split(/\s+/).filter(Boolean),r=all().filter(l=>{const t=[title(l),l.what,l.cat,place(l),l.hide?'':l.name,l.story].join(' ').toLowerCase();return w.every(x=>t.includes(x))&&(!F.state||l.state===F.state)&&(!F.max||l.price<+F.max)&&(!F.cat||l.cat===F.cat)&&(!F.train||l.train)&&(!F.prop||l.prop)&&(!F.fin||l.fin)}).sort(ORD[F.sort]||ORD.new);
+ $('#count').textContent=r.length+(r.length===1?' business':' businesses');
+ $('#list').innerHTML=r.map(l=>card(l)).join('')||'<div class="empty"><h3>No matches yet</h3><p>Try a wider price range or another state.</p><button class="btn" data-clear>Clear filters</button></div>';
+ $('#cats').innerHTML=['',...Object.keys(CATS)].map(c=>`<button data-cat="${e(c)}" aria-pressed="${F.cat===c}">${e(c||'All')}</button>`).join('');
+ $('#opts').innerHTML=[['train','Owner will train you'],['prop','Property included'],['fin','Seller financing']].map(([k,t])=>`<button data-opt="${k}" aria-pressed="${F[k]}">${t}</button>`).join('');
+}
+function drawStates(){const s=[...new Set(all().map(l=>l.state))].sort();$('#state').innerHTML='<option value="">All states</option>'+s.map(x=>`<option>${e(x)}</option>`).join('');$('#state').value=F.state}
+const syncF=()=>{for(const k of['q','state','max','sort'])$('#'+k).value=F[k];drawList()};
+const badge=()=>{const n=saved.filter(find).length;$('#nsaved').textContent=n?` (${n})`:''};
+function toast(t,act,fn){const b=$('#toast');b.textContent=t;if(act){const k=document.createElement('button');k.textContent=act;k.onclick=()=>{b.hidden=true;fn()};b.append(k)}b.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>b.hidden=true,6000)}
+const P=$('#v-page');
+function detail(l){
+ const m=l.cash?(l.price/l.cash).toFixed(1):'–',who=e(l.owner||'the owner');
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">${e(title(l))}</h1></div>
+ <div class="split"><div>${poster(l)}</div><div class="info"><p class="t">${e(l.what)}<br><span class="mute">${e(place(l))}${l.est?`<br>Since ${e(l.est)}`:''}</span></p><div><p class="mute">${l.sold?'This business has sold':l.own?'Asking price':'Asking price (sample listing)'}</p><p class="price">${usd(l.price)}</p><div class="row" style="margin-top:22px">${l.own?`<button class="btn" data-edit="${e(l.id)}">Edit listing</button>`:`<a class="btn" href="#listing-${e(l.id)}" data-goto="contact">Message ${who}</a>`}<button class="btn line" data-save="${e(l.id)}" data-text aria-pressed="${saved.includes(l.id)}">${saved.includes(l.id)?'Saved':'Save'}</button><a class="go" href="#browse">All businesses →</a></div></div></div></div>
+ <div class="bar"><h2>The numbers</h2></div><div class="facts"><div><b>${l.cash?usd(l.cash):'Ask'}</b><span class="mute">yearly cash flow to the owner</span></div><div><b>${l.rev?usd(l.rev):'Ask'}</b><span class="mute">yearly revenue</span></div><div><b>${m}${l.cash?'×':''}</b><span class="mute">price to cash flow</span></div><div><b>${e(l.staff||'0')}</b><span class="mute">${+l.staff===1?'employee':'employees'}</span></div></div>
+ <div class="bar"><h2>From ${who}</h2><p class="story">${e(l.story)}</p></div>
+ <div class="bar" style="margin-top:20px"><h2>The details</h2><dl>${[['Reason for selling',l.why],['Included',l.incl],['Training',l.train||'Ask the owner'],['Property',l.prop?'Included':'Not included'],['Seller financing',l.fin?'Available':'Not offered']].filter(r=>r[1]).map(([a,b])=>`<div><dt>${a}</dt><dd>${e(b)}</dd></div>`).join('')}</dl></div>
+ <div class="split" style="margin-top:40px">${l.cash?`<div class="block"><h2>Could it pay for itself?</h2><p class="price" id="o-left"></p><p class="t" id="o-say"></p><label class="f">Down payment: <span id="o-down"></span><input type="range" id="c-down" min="5" max="60" step="5" value="${calc.down}"></label><label class="f">Loan interest: <span id="o-rate"></span><input type="range" id="c-rate" min="4" max="15" step=".5" value="${calc.rate}"></label><p class="small">A rough guide on a 10-year loan, before tax and before you pay yourself.</p></div>`:''}
+ ${l.own?'':`<form class="stackf" id="contact"><h2>Message ${who}</h2>${sent[l.id]?`<p class="mute">Your message is saved in this browser. This preview doesn't deliver messages yet.</p><p class="story">${e(sent[l.id].text)}</p><button type="button" class="btn line" data-again="${e(l.id)}">Write another</button>`:`<label class="f">Your name<input id="m-name" autocomplete="name" required value="${e(msg.name)}"></label><label class="f">Email<input id="m-email" type="email" autocomplete="email" required value="${e(msg.email)}"></label><label class="f">Message<textarea id="m-text" required placeholder="Say a little about yourself and why this one caught your eye.">${e(msg.id===l.id?msg.text:'')}</textarea></label><button class="btn">Save message</button><p class="small mute">Preview only: this is kept in your browser and not delivered.</p>`}</form>`}</div>`;
+ const run=()=>{if(!l.cash)return;calc.down=+$('#c-down').value;calc.rate=+$('#c-rate').value;const r=calc.rate/1200,loan=l.price*(1-calc.down/100),pay=loan*r/(1-(1+r)**-120),left=l.cash-pay*12;$('#o-down').textContent=`${calc.down}% (${usd(l.price*calc.down/100)})`;$('#o-rate').textContent=calc.rate+'%';$('#o-left').textContent=(left<0?'−':'')+usd(Math.abs(left))+' a year';$('#o-say').textContent=(left<0?'short':'left')+` after loan payments of ${usd(pay)} a month.`};
+ run();for(const i of['#c-down','#c-rate'])$(i)?.addEventListener('input',run);
+ const f=$('#contact');f?.addEventListener('input',()=>msg={id:l.id,name:$('#m-name').value,email:$('#m-email').value,text:$('#m-text').value});
+ f?.addEventListener('submit',v=>{v.preventDefault();sent[l.id]={text:$('#m-text').value,at:Date.now()};put('sent',sent);msg.text='';detail(l);$('#contact').scrollIntoView({block:'center'})});
+}
+const simple=(h,sub,items,none)=>P.innerHTML=`<div class="top"><h1 tabindex="-1">${h}</h1></div><div class="bar" style="margin-top:0"><p class="t mute">${sub}</p></div><div class="grid" style="margin-top:0">${items||none}</div>`;
+function drawSaved(){const r=all().filter(l=>saved.includes(l.id));simple('Saved businesses','Kept in this browser.',r.map(l=>card(l)).join(''),'<div class="empty"><h3>Nothing saved yet</h3><p>Tap the heart on any business to keep it here.</p><a class="btn" href="#browse">Browse businesses</a></div>')}
+function drawMine(){simple('My listings','Posted from this browser. Only you can see them in this preview.',mine.map(l=>`<div class="card">${card({...l,own:true})}${planEnds(l)?`<p class="small mute" style="margin-top:4px">${planEnds(l)}</p>`:''}<div class="row" style="margin-top:6px"><button class="go" style="min-height:44px" data-edit="${e(l.id)}">Edit</button><button class="go" style="min-height:44px" data-sold="${e(l.id)}">${l.sold?'Relist':'Mark as sold'}</button><button class="go" style="min-height:44px" data-del="${e(l.id)}">Delete</button></div></div>`).join(''),'<div class="empty"><h3>You haven\'t posted a business</h3><p>It takes five short steps, and your draft saves as you go.</p><a class="btn" href="#sell">Post your business</a></div>')}
+
+const STEPS=['The business','The numbers','Your story','Your poster','Plan and publish'];
+const REQ=[['name','what','cat','state'],['price'],['owner','email','story'],[],['plan']];
+const fld=(k,l,o={})=>`<label class="f ${o.w?'w':''}">${l}${o.area?`<textarea id="s-${k}" data-k="${k}" placeholder="${e(o.ph)}">${e(d[k])}</textarea>`:o.opts?`<select id="s-${k}" data-k="${k}"><option value="">Choose one</option>${o.opts.map(x=>`<option${d[k]===x?' selected':''}>${e(x)}</option>`).join('')}</select>`:`<input id="s-${k}" data-k="${k}" ${o.n?'inputmode="numeric"':''} ${o.money?'data-money':''} type="${o.type||'text'}" maxlength="${o.max||80}" placeholder="${e(o.ph)}" value="${e(d[k])}">`}${o.hint?`<span class="hint">${o.hint}</span>`:''}<span class="err" id="e-${k}"></span></label>`;
+const chk=(k,l,h)=>`<label class="check w"><input type="checkbox" id="s-${k}" data-k="${k}"${d[k]?' checked':''}><span>${l}<span class="hint">${h}</span></span></label>`;
+const FORM=[
+()=>fld('name','Business name',{w:1,max:40})+chk('hide','Keep the name and town private','Buyers see the type and state only. Useful if staff or customers don\'t know yet.')+fld('what','What is it?',{ph:'Bakery, print shop, dental lab',max:40})+fld('cat','Category',{opts:Object.keys(CATS)})+fld('town','Town or city')+fld('state','State',{opts:STATES})+fld('est','Year it opened',{n:1,max:4,ph:'1988'})+fld('staff','Number of employees',{n:1,max:5}),
+()=>fld('price','Asking price',{n:1,money:1,w:1,ph:'$'})+fld('rev','Yearly revenue',{n:1,money:1,ph:'$',hint:'Total sales last year'})+fld('cash','Yearly cash flow',{n:1,money:1,ph:'$',hint:'Profit plus what you pay yourself'})+'<p class="w small" id="mult" aria-live="polite"></p>'+chk('prop','Property is included','The building or land comes with the sale.')+chk('fin','I\'m open to seller financing','The buyer pays part of the price to you over time.'),
+()=>fld('owner','Your first name',{max:30})+fld('email','Your email',{type:'email',hint:'Kept private, never shown on the listing'})+fld('why','Why are you selling?',{w:1,ph:'Retiring after 30 years'})+fld('story','Your story',{w:1,area:1,ph:'How it started, what makes it work, and what a new owner could do with it.'})+fld('incl','What\'s included?',{w:1,ph:'Equipment, stock, vehicles, customer list',max:140})+fld('train','How long will you help the new owner?',{w:1,ph:'3 months'}),
+()=>`<fieldset class="w"><legend>Poster</legend><div class="pick" id="kinds"></div></fieldset><fieldset class="w"><legend>Color</legend><div class="pick" id="cols"></div></fieldset><div class="w"><label class="f">Or use a photo<input type="file" id="s-photo" accept="image/*"><span class="hint">Shown in place of the poster.</span><span class="err" id="e-photo"></span></label><button type="button" class="go" id="nophoto" style="min-height:44px"${d.photo?'':' hidden'}>Remove photo</button></div>`,
+()=>`<fieldset class="w"><legend>Choose a plan</legend>${Object.entries(PLANS).map(([k,p],i)=>`<label class="opt"><input type="radio" name="plan" data-k="plan" value="${k}" id="${i?'s-plan-'+k:'s-plan'}"${d.plan===k?' checked':''}><span class="t">${p.name}</span><span class="t">${usd(p.price)}</span><span></span><span class="small mute">${p.renew}</span><span class="small mute">${p.per}</span></label>`).join('')}<span class="err" id="e-plan"></span></fieldset><div class="w"><p class="t" id="due"></p><p class="small mute">Preview only. No card is needed and nothing is charged.</p></div><div class="w">${chk('agree','I agree to the draft terms','Includes the renewal and refund rules.')}<a class="small" style="text-decoration:underline" href="#terms">Read the terms</a><span class="err" id="e-agree"></span></div>`];
+const looks=()=>{if(step!==3)return;const s=symOf(d);$('#kinds').innerHTML=Object.keys(SYM).map(k=>`<button type="button" data-kind="${k}" aria-pressed="${s===k}">${poster({...d,sym:k,photo:''})}${SYM[k]}</button>`).join('');$('#cols').innerHTML=PAL.map((p,i)=>`<button type="button" data-col="${i}" aria-pressed="${palOf(d)===i}">${poster({...d,color:i,photo:''})}${p[0]}</button>`).join('')};
+function live(){const due=$('#due');if(due){const q=PLANS[d.plan];due.textContent=q?`Due today: ${usd(q.price)}${d.plan==='month'?', then $'+q.price+' every month until you cancel':''}`:''}const v=$('#preview');if(v)v.innerHTML=card({...d},true);const m=$('#mult');if(m){const p=num(d.price),c=num(d.cash);m.textContent=p&&c?`You're asking ${(p/c).toFixed(1)} times yearly cash flow. Buyers use this to compare businesses.`:''}if(!editing)put('draft',d)}
+function drawSell(){
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">${editing?'Edit your listing':'Post your business'}</h1></div><div class="sell"><form id="sform" novalidate><ol class="steps">${STEPS.slice(0,last()+1).map((s,i)=>`<li><button type="button" data-step="${i}" class="${i<step?'done':''}"${i===step?' aria-current="step"':''}>${s}</button></li>`).join('')}</ol><div class="fields">${FORM[step]()}</div><div class="row" style="margin-top:36px">${step?'<button type="button" class="btn line" data-step="'+(step-1)+'">Back</button>':''}<button class="btn">${step<last()?'Continue →':editing?'Save changes':'Publish listing'}</button><span class="small mute">${editing?'':'Draft saves as you type'}</span></div></form><aside><p class="small mute" style="margin-bottom:8px">How buyers will see it</p><div id="preview" style="position:relative"></div></aside></div>`;looks();live()}
+const problem=k=>{const v=String(d[k]??'').trim();if(k==='plan')return PLANS[v]?'':'Choose a plan';if(k==='agree')return d.agree?'':'Please agree to continue';if(REQ.flat().includes(k)&&(!v||(k==='price'&&!num(v))))return 'Please fill this in';if(k==='email'&&!/^\S+@\S+\.\S+$/.test(v))return 'Check the email address';if(k==='est'&&v&&!(+v>=1700&&+v<=new Date().getFullYear()))return 'Enter a year, like 1988';return ''};
+const CHECK=[[...REQ[0],'est'],REQ[1],REQ[2],[],['plan','agree']];
+const last=()=>editing?3:4;
+const valid=i=>{let first;for(const k of CHECK[i]){const t=problem(k),x=$('#e-'+k);if(x)x.textContent=t;$('#s-'+k)?.setAttribute('aria-invalid',!!t);if(t)first??=k}if(first)$('#s-'+first)?.focus();return !first};
+const goStep=n=>{while(step<n){if(!valid(step))return;step++;drawSell()}step=n;drawSell();P.querySelector('h1').focus({preventScroll:true});scrollTo(0,0)};
+function publish(){
+ for(let i=0;i<=last();i++)if(CHECK[i].some(problem)){step=i;drawSell();valid(i);return}
+ const {email,...pub}=d,l={...pub,email,price:num(d.price),rev:num(d.rev),cash:num(d.cash),sym:symOf(d),id:editing||'u'+Date.now().toString(36),at:mine.find(x=>x.id===editing)?.at||Date.now(),sold:mine.find(x=>x.id===editing)?.sold||false};
+ const next=editing?mine.map(x=>x.id===editing?l:x):[l,...mine];
+ if(!put('mine',next)&&l.photo){if(step!==3){step=3;drawSell()}$('#e-photo').textContent='This browser has no room for the photo. Remove it and try again.';return}
+ mine=next;if(!editing)put('draft',{});const was=editing;editing=null;d=blank();step=0;refresh();toast(was?'Changes saved':'Your listing is up, in this browser only');location.hash='listing-'+l.id}
+const refresh=()=>{drawStreet();drawStates();drawList();badge()};
+
+function route(first){
+ const h=location.hash.slice(1)||'home';$$('header a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const home=h==='home'||h==='browse';const how=['how','pricing','terms'].includes(h);if(how)$('header .main .hw').setAttribute('aria-current','page'),$('header .sub .hw').setAttribute('aria-current','page');$('#v-home').hidden=!home;$('#v-how').hidden=!how;P.hidden=home||how;
+ if(h!=='sell'&&editing){editing=null;d={...blank(),...get('draft',{})};step=0}
+ if(how){P.innerHTML='';if(h==='how'){scrollTo(0,0);if(!first)$('#v-how h1').focus({preventScroll:true})}else $(h==='terms'?'#terms-top':'#pricing').scrollIntoView();return}
+ if(home){P.innerHTML='';if(h==='browse')$('#browse-top').scrollIntoView();else if(!first)scrollTo(0,0);return}
+ if(h==='sell')drawSell();else if(h==='saved')drawSaved();else if(h==='mine')drawMine();
+ else{const l=h.startsWith('listing-')&&find(h.slice(8));l?detail(l):simple('That page isn\'t here','The listing may have been removed.','','<div class="empty"><a class="btn" href="#browse">Browse businesses</a></div>')}
+ scrollTo(0,0);if(!first)P.querySelector('h1')?.focus({preventScroll:true})}
+addEventListener('hashchange',()=>route());
+$('#plans').innerHTML=Object.entries(PLANS).map(([k,p])=>`<article class="plan" data-p="${k}" style="background:${p.bg};color:${p.ink}">${p.best?`<span class="best">${p.best}</span>`:''}<h3 class="t">${p.name}</h3><p class="t">${p.say}</p><p class="big">${usd(p.price)}</p><p class="t">${p.per}</p><p class="small">${p.renew}</p><a class="btn" href="#sell" data-plan="${k}">Choose ${p.name.toLowerCase()}</a></article>`).join('');
+$('#termlist').innerHTML=TERMS.map(([a,b])=>`<section><h3>${a}</h3><p>${b}</p></section>`).join('');
+const costs=()=>{const w=+$('#c-weeks').value,c=Object.keys(PLANS).map(k=>[k,planCost(k,w)]),m=Math.max(...c.map(x=>x[1]));$('#o-weeks').textContent=w+(w===1?' week':' weeks');$('#costs').innerHTML=c.map(([k,v])=>`<div><p><span>${PLANS[k].name}</span><span>${usd(v)}</span></p><i style="width:${v/m*100}%;background:${PLANS[k].bg}"></i></div>`).join('')};
+$('#c-weeks').addEventListener('input',costs);costs();
+
+document.addEventListener('click',v=>{const b=v.target.closest('button,a');if(!b)return;const t=b.dataset;
+ if(b.getAttribute('href')==='#browse'&&location.hash==='#browse')$('#browse-top').scrollIntoView();
+ if(t.plan){d.plan=t.plan;if(!editing)put('draft',d)}
+ if(t.goto){v.preventDefault();$('#'+t.goto).scrollIntoView({block:'center'});$('#m-name')?.focus({preventScroll:true})}
+ if(t.save){const i=t.save,on=!saved.includes(i);saved=on?[...saved,i]:saved.filter(x=>x!==i);put('saved',saved);badge();$$(`[data-save="${CSS.escape(i)}"]`).forEach(x=>{x.setAttribute('aria-pressed',on);if('text'in x.dataset)x.textContent=on?'Saved':'Save'});if(location.hash==='#saved')drawSaved()}
+ if('cat'in t){F.cat=t.cat;drawList();$(`[data-cat="${CSS.escape(t.cat)}"]`).focus()}if(t.opt){F[t.opt]=!F[t.opt];drawList();$(`[data-opt=${t.opt}]`).focus()}
+ if('clear'in t){F={q:'',state:'',max:'',sort:F.sort,cat:'',train:false,prop:false,fin:false};syncF()}
+ if(t.again){delete sent[t.again];put('sent',sent);detail(find(t.again))}
+ if(t.step)goStep(+t.step);if(t.kind){d.sym=t.kind;looks();live();$(`[data-kind=${t.kind}]`).focus()}if(t.col){d.color=+t.col;looks();live();$(`[data-col="${t.col}"]`).focus()}
+ if(b.id==='nophoto'){d.photo='';$('#s-photo').value='';b.hidden=true;live()}
+ if(t.edit){const l=mine.find(x=>x.id===t.edit);d={...blank(),...l};for(const k of['price','rev','cash'])d[k]=l[k]?l[k].toLocaleString('en-US'):'';editing=l.id;step=0;location.hash='sell'}
+ if(t.sold){mine=mine.map(x=>x.id===t.sold?{...x,sold:!x.sold}:x);put('mine',mine);refresh();drawMine()}
+ if(t.del){const old=mine;mine=mine.filter(x=>x.id!==t.del);put('mine',mine);refresh();drawMine();toast('Listing deleted','Undo',()=>{mine=old;put('mine',mine);refresh();if(location.hash==='#mine')drawMine()})}
+});
+P.addEventListener('input',v=>{const k=v.target.dataset.k;if(!k)return;d[k]=v.target.type==='checkbox'?v.target.checked:v.target.value;if($('#e-'+k)?.textContent)$('#e-'+k).textContent=problem(k);live()});
+P.addEventListener('focusout',v=>{const t=v.target;if('money'in t.dataset&&t.value){t.value=d[t.dataset.k]=num(t.value)?num(t.value).toLocaleString('en-US'):'';live()}});
+P.addEventListener('submit',v=>{if(v.target.id!=='sform')return;v.preventDefault();step<last()?goStep(step+1):publish()});
+P.addEventListener('change',async v=>{if(v.target.id!=='s-photo'||!v.target.files[0])return;try{const m=await createImageBitmap(v.target.files[0]),s=Math.min(1,1100/Math.max(m.width,m.height)),c=document.createElement('canvas');c.width=m.width*s;c.height=m.height*s;c.getContext('2d').drawImage(m,0,0,c.width,c.height);d.photo=c.toDataURL('image/jpeg',.8);$('#e-photo').textContent='';$('#nophoto').hidden=false;live()}catch{$('#e-photo').textContent="That file couldn't be opened. Try a JPG or PNG."}});
+for(const k of['q','state','max','sort'])$('#'+k).addEventListener('input',v=>{F[k]=v.target.value;drawList()});
+const walk=n=>$('#street').scrollBy({left:n*Math.max(240,$('#street').clientWidth*.6),behavior:'smooth'});$('#prev').onclick=()=>walk(-1);$('#next').onclick=()=>walk(1);
+$('#street').addEventListener('keydown',v=>{const n={ArrowLeft:-1,ArrowRight:1}[v.key];if(n){v.preventDefault();walk(n)}});
+addEventListener('claude:export',v=>v.detail.setRows('#list',all().map(l=>({Business:title(l),Type:l.what,Place:place(l),Price:usd(l.price),'Cash flow':usd(l.cash),Revenue:usd(l.rev),Saved:saved.includes(l.id)?'Yes':'No'}))));
+const start=s=>{$$('[data-name]').forEach(x=>x.textContent=NAME);if(s?.F){F=s.F;d={...blank(),...s.d};step=s.step;editing=s.editing;msg=s.msg;calc=s.calc}refresh();syncF();route(true)};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({F,d,step,editing,msg,calc}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
