@@ -279,11 +279,14 @@ function publish(){
  mine=next;if(!editing)put('draft',{});const was=editing;editing=null;d=blank();step=0;refresh();toast(was?'Changes saved':'Your listing is up, in this browser only');location.hash='listing-'+l.id}
 const refresh=()=>{drawStreet();drawStates();drawList();badge()};
 
+// glide to the listings, unless the visitor has asked their device for less motion
+const toListings=smooth=>$('#browse-top').scrollIntoView({behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});
 function route(first){
+ const onHome=!$('#v-home').hidden;
  const h=location.hash.slice(1)||'home';$$('header a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const home=h==='home'||h==='browse';const how=['how','pricing','terms'].includes(h);if(how)$('header .main .hw').setAttribute('aria-current','page'),$('header .sub .hw').setAttribute('aria-current','page');$('#v-home').hidden=!home;$('#v-how').hidden=!how;P.hidden=home||how;
  if(h!=='sell'&&editing){editing=null;d={...blank(),...get('draft',{})};step=0}
  if(how){P.innerHTML='';if(h==='how'){scrollTo(0,0);if(!first)$('#v-how h1').focus({preventScroll:true})}else $(h==='terms'?'#terms-top':'#pricing').scrollIntoView();return}
- if(home){P.innerHTML='';if(h==='browse')$('#browse-top').scrollIntoView();else if(!first)scrollTo(0,0);return}
+ if(home){P.innerHTML='';if(h==='browse')toListings(!first&&onHome);else if(!first)scrollTo(0,0);return}
  if(h==='sell')drawSell();else if(h==='saved')drawSaved();else if(h==='mine')drawMine();
  else{const l=h.startsWith('listing-')&&find(h.slice(8));l?detail(l):simple('That page isn\'t here','The listing may have been removed.','','<div class="empty"><a class="btn" href="#browse">Browse businesses</a></div>')}
  scrollTo(0,0);if(!first)P.querySelector('h1')?.focus({preventScroll:true})}
@@ -294,7 +297,7 @@ const costs=()=>{const w=+$('#c-weeks').value,c=Object.keys(PLANS).map(k=>[k,pla
 $('#c-weeks').addEventListener('input',costs);costs();
 
 document.addEventListener('click',v=>{const b=v.target.closest('button,a');if(!b)return;const t=b.dataset;
- if(b.getAttribute('href')==='#browse'&&location.hash==='#browse')$('#browse-top').scrollIntoView();
+ if(b.getAttribute('href')==='#browse'&&location.hash==='#browse')toListings(true);
  if(t.plan){d.plan=t.plan;if(!editing)put('draft',d)}
  if(t.goto){v.preventDefault();$('#'+t.goto).scrollIntoView({block:'center'});$('#m-name')?.focus({preventScroll:true})}
  if(t.save){const i=t.save,on=!saved.includes(i);saved=on?[...saved,i]:saved.filter(x=>x!==i);put('saved',saved);badge();$$(`[data-save="${CSS.escape(i)}"]`).forEach(x=>{x.setAttribute('aria-pressed',on);if('text'in x.dataset)x.textContent=on?'Saved':'Save'});if(location.hash==='#saved')drawSaved()}
