@@ -126,6 +126,16 @@ header nav{white-space:nowrap}header .sub .hw{display:none}
   <div><dt>Browse for free</dt><dd>Search, save and message owners at no cost.</dd></div>
   <div><dt>Ask questions</dt><dd>Learn why they're selling, what's included and how long they'll help you settle in.</dd></div>
   <div><dt>Check everything</dt><dd>Have an accountant and a lawyer review the books, lease and contracts before you pay anything.</dd></div></dl></div>
+ <section id="checklist"><div class="bar"><h2>Buyer's checklist</h2><p class="t mute">General tips, not legal or financial advice</p></div>
+  <div class="terms">
+  <section><h3>Why they're selling</h3><p>Ask what a normal week looks like, what's hard about it and what they would change.</p></section>
+  <section><h3>The numbers</h3><p>Ask for at least three years of tax returns, profit and loss statements and bank statements, and check that they agree.</p></section>
+  <section><h3>The customers</h3><p>Find out how much of the income comes from the biggest few, and whether they would stay with a new owner.</p></section>
+  <section><h3>The team</h3><p>Learn who plans to stay, what they're paid and what only the owner knows how to do.</p></section>
+  <section><h3>The lease</h3><p>Read it early. Check how long is left, what the rent will be and whether the landlord has to approve you.</p></section>
+  <section><h3>What's included</h3><p>Get a written list of the equipment, stock, name, website, phone number and accounts that come with the sale.</p></section>
+  <section><h3>Debts and permits</h3><p>Have a lawyer look for loans, liens, unpaid taxes and lawsuits, and tell you which licenses you need in your own name.</p></section>
+  <section><h3>The handover</h3><p>Agree in writing on how long the owner will train you, and on whether they can open a competing business.</p></section></div></section>
  <section id="pricing"><div class="bar"><h2>What it costs to post</h2><p class="t mute">One listing, no commission</p></div>
   <div class="offer"><b>First 50 sellers post free</b><span class="t">A full year, one listing each</span></div>
   <div class="plans" id="plans"></div>
@@ -137,7 +147,7 @@ header nav{white-space:nowrap}header .sub .hw{display:none}
 </div>
 <div id="v-page" hidden></div>
 </main>
-<footer><a class="name" href="#home" data-name></a><div><nav aria-label="Buy"><a href="#browse">Browse businesses</a><a href="#saved">Saved</a><a href="#how">How it works</a></nav><nav aria-label="Sell"><a href="#sell">Post your business</a><a href="#mine">My listings</a><a href="#pricing">Pricing</a><a href="#terms">Terms</a></nav><p>ownthisbiz.com<br>Early preview. Anything you post or save stays in this browser, and messages are not delivered yet. Have a lawyer and an accountant check the books before you buy or sell.</p></div></footer>
+<footer><a class="name" href="#home" data-name></a><div><nav aria-label="Buy"><a href="#browse">Browse businesses</a><a href="#saved">Saved</a><a href="#how">How it works</a><a href="#checklist">Buyer's checklist</a></nav><nav aria-label="Sell"><a href="#sell">Post your business</a><a href="#mine">My listings</a><a href="#pricing">Pricing</a><a href="#terms">Terms</a></nav><p>ownthisbiz.com<br>Early preview. Anything you post or save stays in this browser, and messages are not delivered yet. Have a lawyer and an accountant check the books before you buy or sell.</p></div></footer>
 <div id="toast" role="status" hidden></div>
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -406,9 +416,9 @@ const refresh=()=>{drawStreet();drawStates();drawList();badge()};
 const toListings=smooth=>$('#browse-top').scrollIntoView({behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});
 function route(first){
  const onHome=!$('#v-home').hidden;
- const h=location.hash.slice(1)||'home';$$('header a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const home=h==='home'||h==='browse';const how=['how','pricing','terms'].includes(h);if(how)$('header .main .hw').setAttribute('aria-current','page'),$('header .sub .hw').setAttribute('aria-current','page');$('#v-home').hidden=!home;$('#v-how').hidden=!how;P.hidden=home||how;
+ const h=location.hash.slice(1)||'home';$$('header a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const home=h==='home'||h==='browse';const how=['how','pricing','terms','checklist'].includes(h);if(how)$('header .main .hw').setAttribute('aria-current','page'),$('header .sub .hw').setAttribute('aria-current','page');$('#v-home').hidden=!home;$('#v-how').hidden=!how;P.hidden=home||how;
  if(h!=='sell'&&editing){editing=null;d={...blank(),...get('draft',{})};step=0}
- if(how){P.innerHTML='';if(h==='how'){scrollTo(0,0);if(!first)$('#v-how h1').focus({preventScroll:true})}else $(h==='terms'?'#terms-top':'#pricing').scrollIntoView();return}
+ if(how){P.innerHTML='';if(h==='how'){scrollTo(0,0);if(!first)$('#v-how h1').focus({preventScroll:true})}else $(h==='terms'?'#terms-top':'#'+h).scrollIntoView();return}
  if(home){P.innerHTML='';if(h==='browse')toListings(!first&&onHome);else if(!first)scrollTo(0,0);return}
  if(h==='sell')drawSell();else if(h==='saved')drawSaved();else if(h==='mine')drawMine();
  else{const l=h.startsWith('listing-')&&find(h.slice(8));l?detail(l):simple('That page isn\'t here','The listing may have been removed.','','<div class="empty"><a class="btn" href="#browse">Browse businesses</a></div>')}
